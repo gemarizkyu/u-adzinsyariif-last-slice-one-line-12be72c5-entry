@@ -1,0 +1,1 @@
+{"description":"Last Slice, One Line — make.fun bounty entry: one funny line in the voice of the last slice of pizza nobody took.","engines":{"node":">=22.18"},"license":"MIT","name":"last-slice-one-line","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
